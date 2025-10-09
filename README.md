@@ -14,15 +14,12 @@ public class MyScript : MonoBehaviour
     //item count
     int all_items = 0;
     int current_items = 0;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         panel.SetActive(false);
         message.gameObject.SetActive(false);
         all_items = GameObject.FindGameObjectsWithTag("Item").Length;
     }
-
-    // Update is called once per frame
     void Update()
     {
         display_items.text = "Items : "+current_items+"/"+all_items;
@@ -79,6 +76,4 @@ public class MyScript : MonoBehaviour
         }
     }
 }
-
-
 ```
