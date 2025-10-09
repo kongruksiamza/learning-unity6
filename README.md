@@ -29,8 +29,13 @@
   </a>
 </div>
 
-## โค้ด Script.cs
+## 📚 ไฟล์ Assets ประกอบการสอน
+- [AssetUnity6](https://github.com/kongruksiamza/learning-unity6/tree/d55f4f3e2266a2280e9acf875d8818890fa7bd9f/AssetUnity6)
+- [Starter Assets ThirdPerson](https://assetstore.unity.com/packages/essentials/starter-assets-thirdperson-updates-in-new-charactercontroller-pa-196526)
+- [Terrain Sample Asset Pack](https://assetstore.unity.com/packages/3d/environments/landscapes/terrain-sample-asset-pack-145808)
+- [Fantasy Skybox](https://assetstore.unity.com/packages/2d/textures-materials/sky/fantasy-skybox-free-18353)
 
+## 📄 โค้ด Script.cs
 ```
 using TMPro;
 using UnityEngine;
