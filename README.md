@@ -35,7 +35,7 @@
 - [Terrain Sample Asset Pack](https://assetstore.unity.com/packages/3d/environments/landscapes/terrain-sample-asset-pack-145808)
 - [Fantasy Skybox](https://assetstore.unity.com/packages/2d/textures-materials/sky/fantasy-skybox-free-18353)
 
-## 📄 โค้ด Script.cs
+## 📄 โค้ด MyScript.cs
 ```
 using TMPro;
 using UnityEngine;
